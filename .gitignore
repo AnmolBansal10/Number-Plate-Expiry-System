@@ -1,0 +1,6 @@
+dataset/
+yolov8n.pt
+mock_db/
+runs/
+__pycache__/
+*.log

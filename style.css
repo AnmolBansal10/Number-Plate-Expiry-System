@@ -1,0 +1,173 @@
+/* --- DARK KNIGHT THEME --- */
+
+:root {
+    --primary-bg: #101012;       /* Very dark background */
+    --secondary-bg: #1a1a1a;     /* Lighter gray for sidebar/cards */
+    --accent-color: #fddb00;     /* Batman yellow */
+    --accent-hover: #f5b922;     /* Darker yellow for hover */
+    --text-color: #e0e0e0;       /* Light gray for body text */
+    --heading-color: #ffffff;    /* White for main headings */
+    --border-color: #333333;     /* Dark border color */
+}
+
+/*
+General App Styling
+*/
+
+/* Main background */
+[data-testid="stAppViewContainer"] {
+    background-color: var(--primary-bg);
+    color: var(--text-color);
+}
+
+/* Main content area */
+[data-testid="block-container"] {
+    color: var(--text-color);
+}
+
+/* Headings and text */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--heading-color);
+}
+
+p, [data-testid="stMarkdown"] {
+    color: var(--text-color);
+}
+
+/* Style the sidebar */
+[data-testid="stSidebar"] {
+    background-color: var(--secondary-bg);
+    border-right: 1px solid var(--border-color);
+}
+
+[data-testid="stSidebar"] h1 {
+    color: var(--accent-color); /* Title in yellow */
+}
+
+[data-testid="stSidebar"] [data-testid="stMarkdown"] {
+    color: var(--text-color);
+}
+
+/*
+UI Elements
+*/
+
+/* Style buttons */
+[data-testid="stButton"] button {
+    background-color: var(--accent-color);
+    color: #000000; /* Black text on yellow button */
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: 700; /* Bolder text */
+    transition: background-color 0.3s ease;
+}
+
+[data-testid="stButton"] button:hover {
+    background-color: var(--accent-hover);
+    color: #000000;
+    border: none;
+}
+
+[data-testid="stButton"] button:focus {
+    box-shadow: 0 0 0 2px var(--primary-bg), 0 0 0 4px var(--accent-hover);
+    background-color: var(--accent-hover);
+    color: #000000;
+    border: none;
+}
+
+/* Disabled button */
+[data-testid="stButton"] button:disabled {
+    background-color: #333333;
+    color: #777777;
+}
+
+/* Style the file uploader */
+[data-testid="stFileUploader"] {
+    border: 2px dashed var(--accent-color);
+    background-color: var(--secondary-bg);
+    border-radius: 8px;
+    padding: 10px;
+}
+
+[data-testid="stFileUploader"] label {
+    color: var(--accent-color);
+    font-weight: 600;
+}
+
+[data-testid="stFileUploader"] [data-testid="stMarkdown"] {
+    color: var(--text-color);
+}
+
+/* Text input box */
+[data-testid="stTextInput"] input {
+    background-color: var(--secondary-bg);
+    color: var(--accent-color); /* Yellow text for the plate */
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-family: 'Consolas', 'Courier New', monospace; /* Tech font */
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+/* Expander / Details */
+[data-testid="stExpander"] {
+    background-color: var(--secondary-bg);
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+
+[data-testid="stExpander"] summary {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--heading-color);
+}
+
+/* Info box (in sidebar) */
+[data-testid="stInfo"] {
+    background-color: var(--secondary-bg);
+    border: 1px solid var(--border-color);
+}
+
+/*
+Custom Alert Boxes (Dark Theme)
+*/
+
+.alert {
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.alert-success {
+    color: #c3e6cb;
+    background-color: #1c3b2f; /* Dark green */
+    border-color: #2a5845;
+}
+
+.alert-danger {
+    color: #f5c6cb;
+    background-color: #4d1a21; /* Dark red */
+    border-color: #721c24;
+}
+
+.alert-warning {
+    color: #000000;
+    background-color: var(--accent-color); /* Bright yellow */
+    border-color: var(--accent-hover);
+    font-weight: 700;
+}
+
+.alert-info {
+    color: #bee5eb;
+    background-color: #1f3c4d; /* Dark blue */
+    border-color: #2c546b;
+}
+
+/* Spinner */
+[data-testid="stSpinner"] {
+    color: var(--accent-color);
+}

@@ -1,0 +1,15 @@
+# YOLOv8 Dataset Configuration File
+
+# Dataset paths
+# IMPORTANT: These paths point to the *newly created* dataset.
+# Run 'convert_voc_to_yolo.py' first!
+train: ../dataset/yolo_dataset/images/train
+val: ../dataset/yolo_dataset/images/val
+
+# Number of classes
+nc: 1
+
+# Class names
+# IMPORTANT: Make sure this matches the 'CLASSES' list
+# in your 'convert_voc_to_yolo.py' script.
+names: ['number_plate']
